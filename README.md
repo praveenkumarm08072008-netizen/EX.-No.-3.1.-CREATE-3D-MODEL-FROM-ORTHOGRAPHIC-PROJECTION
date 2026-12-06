@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:02-11-2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +11,49 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1.Open Autodesk Fusion 360 and create a new design. Select Create Sketch and choose the XY plane.
+<img width="522" height="901" alt="Screenshot 2026-12-06 222851" src="https://github.com/user-attachments/assets/d891115d-5467-464d-aa53-828f045d2f8e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+2.Draw the first rectangular part  using the  Line Tool .
+<img width="751" height="471" alt="Screenshot 2026-12-06 221516" src="https://github.com/user-attachments/assets/9f91494a-5e45-41b5-b03c-227cd4b25eee" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.Draw the line of width 18 mm.
+4.Maintain 11 mm thickness for both side arms.
+5.Maintain the required  length according to the top view 52 mm using the dimension tool.
+<img width="417" height="608" alt="Screenshot 2026-12-06 221531" src="https://github.com/user-attachments/assets/4cd2f331-23f5-48bd-8314-a41c6bc22e20" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+6.Click Finish Sketch and extrude the sketch by 32mm height with new body operation.
+<img width="476" height="496" alt="Screenshot 2026-12-06 221543" src="https://github.com/user-attachments/assets/bd7cdb03-7b74-4414-b839-6a5ab3c250ce" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+7.Make the front rounded portion by using a ChamferTool of radius 16mm.
+<img width="771" height="680" alt="Screenshot 2026-12-06 221603" src="https://github.com/user-attachments/assets/058a5996-34b5-4f05-939c-696d4cadca97" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+8.Then Extrude the new rounded portion by using the extrude tool.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+9.Draw a circle of diameter 16 mm  at the centre with 36mm distance away from the centre.Use dimension tool to correct it.
+<img width="522" height="745" alt="Screenshot 2026-12-06 221619" src="https://github.com/user-attachments/assets/0c4a01a9-e3b7-4c5f-bb4f-4f63358ebaae" />
 
-7.	Use extrude option to convert 3D model from sketch
+10.Finish the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+11.Use Extrude Tool to extrude the circle and use cut operation.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+12.Draw the base cylindrical  shape using a Circle tool and draw the circle of diameter 18mm.
+<img width="757" height="741" alt="Screenshot 2026-12-06 221634" src="https://github.com/user-attachments/assets/97682f91-1304-45b0-91f7-19f55608cbc2" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+13.Then Extrude the base cylindrical sketch using the Extrude tool using join the operation and the distance is 32mm. 
+<img width="765" height="588" alt="Screenshot 2026-12-06 221648" src="https://github.com/user-attachments/assets/a73039c2-7224-4900-bdaf-d926cd5613ff" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+14.Check the  dimensions  by using the Inspect(Measure) tool.
+<img width="431" height="657" alt="Screenshot 2026-12-04 213905" src="https://github.com/user-attachments/assets/d8e72104-a4cb-439e-8182-2b9f22e169b7" />
+
+15.Finally convert  the 3D sketch into isometric drawing and inspect all the measurements are correct or not .
+
+16.After finishing the sketch,switch to drawing mode to plot the sketch in ISO standard.
 
 ## OUTPUT:
+<img width="923" height="731" alt="Screenshot 2026-12-06 221743" src="https://github.com/user-attachments/assets/f98990de-3d97-4813-9275-df8847c93ea2" />
+<img width="873" height="612" alt="Screenshot 2026-12-06 221729" src="https://github.com/user-attachments/assets/a6f42cf5-d8c3-4cd8-a3df-34bfc3cb1af7" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
